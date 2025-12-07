@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+h1 {
+    text-align: center;
+}
+img {
+    width: 50%;
+    margin: 0px;
+    margin-left: 25%;
+}
+body {
+    background-color: gray;
+    color: gold;
+}
+#head1 {
+    background-color: gold;
+    color: maroon;
+    width: 400px;
+    height: 75px;
+    margin: auto;
+    border: 10px groove maroon;
+    border-radius: 5px;
+    font-size: 20px;
+    font-family: 'Press Start 2P';
+    align-content: center;
+}
+#body1 {
+    background-color: gold;
+    color: maroon;
+    margin: 10%;
+    border: 10px groove maroon;
+    border-radius: 5px;
+    font-size: 25px;
+    font-family: Garamond;
+}
+a {
+    color: maroon;
+    font-weight: bold;
+    font-size: 25px;
+}
+a:hover {
+    color: red;
+}
+#center {
+    text-align: center;
+}
+p {
+    margin-left: 10px;
+    margin-right: 10px;
+}
